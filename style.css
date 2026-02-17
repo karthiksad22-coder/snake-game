@@ -1,0 +1,109 @@
+body{
+  margin:0;
+  background:black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:monospace;
+  color:white;
+}
+
+.game-container{ position:relative; text-align:center; }
+
+.topbar{
+  width:320px;
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:6px;
+}
+
+canvas{
+  background:black;
+  border-radius:12px;
+  box-shadow:0 0 25px #00ffe122 inset;
+}
+
+/* 🎮 CONTROLS */
+
+.controls{
+  margin-top:14px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:14px;
+}
+
+.middle{ display:flex; gap:42px; }
+
+.circle{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  border:2px solid #00ffe1;
+
+  background:#050505;
+  color:#00ffe1;
+  font-size:24px;
+
+  box-shadow:
+  0 0 10px #00ffe1,
+  inset 0 0 12px #00ffe144;
+
+  transition:0.15s;
+}
+
+.circle:active{
+  transform:scale(0.85);
+  box-shadow:
+  0 0 25px #00ffe1,
+  inset 0 0 18px #00ffe1;
+}
+
+/* POPUP */
+
+.popup{
+  position:absolute;
+  inset:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:rgba(0,0,0,0.7);
+  z-index:10;
+}
+
+.hidden{ display:none; }
+
+.popup-content{
+  color:#ffd300;
+  text-shadow:0 0 18px #ffd300;
+}
+
+.popup-content button{
+  padding:10px 22px;
+  border:none;
+  border-radius:8px;
+  background:#00ffe1;
+  box-shadow:0 0 15px #00ffe1;
+}
+
+/* SOUND */
+
+.sound-btn{
+  position:absolute;
+  right:0;
+  top:-35px;
+  background:none;
+  border:none;
+  font-size:20px;
+  color:white;
+}
+
+.sound-menu{
+  position:absolute;
+  right:0;
+  top:-85px;
+  background:#111;
+  padding:10px;
+  border-radius:10px;
+}

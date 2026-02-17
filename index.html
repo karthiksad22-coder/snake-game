@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snake</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game-container">
+
+  <div class="topbar">
+    <div>SCORE: <span id="score">0</span></div>
+    <div>BEST: <span id="bestScore">0</span></div>
+  </div>
+
+  <canvas id="game" width="320" height="400"></canvas>
+
+  <button class="sound-btn" onclick="toggleSoundMenu()">🔊</button>
+
+  <div id="soundMenu" class="sound-menu hidden">
+    <button onclick="toggleMute()">MUTE</button>
+    <input type="range" id="volumeSlider" min="0" max="1" step="0.01">
+  </div>
+
+  <!-- 🎮 CONTROLS -->
+  <div class="controls">
+
+    <button class="circle" onpointerdown="setDir({x:0,y:-1})">▲</button>
+
+    <div class="middle">
+      <button class="circle" onpointerdown="setDir({x:-1,y:0})">◀</button>
+      <button class="circle" onpointerdown="setDir({x:1,y:0})">▶</button>
+    </div>
+
+    <button class="circle" onpointerdown="setDir({x:0,y:1})">▼</button>
+
+  </div>
+
+  <div id="gameOverPopup" class="popup hidden">
+    <div class="popup-content">
+      <h1>GAME OVER</h1>
+      <p id="finalScore">Score: 0</p>
+      <button onclick="restartGame()">PLAY</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
